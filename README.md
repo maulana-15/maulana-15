@@ -1,12 +1,12 @@
 <div align="center">
 
-  <!-- Custom SVG Banner -->
-  <img src="./banner.svg" alt="Trio Maulana Malik - Data Analyst & Business Intelligence" width="100%" />
+  <!-- Banner PNG -->
+  <img src="./banner.png" alt="Trio Maulana Malik - Data Analyst & Business Intelligence" width="100%" />
 
   <br/><br/>
 
   <!-- Animated Typing Subtitle -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Transforming+Operational+%26+Business+Data+into+KPI+Insights;Python+%E2%80%A2+Pandas+%E2%80%A2+NumPy+%E2%80%A2+SQL+%E2%80%A2+Excel+%E2%80%A2+Streamlit;Open+for+Junior+Data+Analyst+%26+Data+Analyst+Intern+Roles" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=Transforming+Operational+%26+Business+Data+into+KPI+Insights;Python+%7C+Pandas+%7C+NumPy+%7C+SQL+%7C+Excel+%7C+Streamlit" alt="Typing Animation" />
 
   <br/>
 
